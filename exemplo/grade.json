@@ -1,0 +1,32 @@
+{
+  "emissora": "Rádio Vale FM (fictícia)",
+  "programas": [
+    {
+      "nome": "Jornal da Manhã",
+      "dia": "seg",
+      "inicio": "06:00",
+      "fim": "08:00",
+      "tipo": "jornalismo",
+      "audiencia": 42000,
+      "producao": "pronto"
+    },
+    {
+      "nome": "Manhã Musical",
+      "dia": "seg",
+      "inicio": "08:00",
+      "fim": "11:00",
+      "tipo": "musical",
+      "audiencia": 35500,
+      "producao": "pronto"
+    },
+    {
+      "nome": "Jornal da Noite",
+      "dia": "seg",
+      "inicio": "18:00",
+      "fim": "19:00",
+      "tipo": "jornalismo",
+      "audiencia": 51300,
+      "producao": "gravando"
+    }
+  ]
+}
