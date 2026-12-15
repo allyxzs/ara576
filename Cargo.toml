@@ -1,0 +1,18 @@
+[package]
+name = "ara576"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 576 Rádio & TV — grade de programação local: horários, conflitos, audiência registrada e produção pendente, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara576"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara576"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
